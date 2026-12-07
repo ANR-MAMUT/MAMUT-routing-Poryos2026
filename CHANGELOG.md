@@ -1,5 +1,9 @@
 # Changelog — Poryos2026 collection
 
+## 2026-12-07. Euclidean CVRP improvements for Lyon and San Francisco
+
+InfinitySpeed improved the Lyon n500 POI record by 8.749 m with 35 routes and the San Francisco n1000 POI record by 298.131 m with 76 routes. The native and Python exact checkers agreed on both improvements. [Verification record](contributions/2026-12-07-issue-3.json).
+
 ## 2026-11-26. Improved Duration records
 
 - Florian Rascoussier improved the total route duration for 58 TDVRPTW instances. The Kayros development build produced 57 solutions. Kayros 1.7.1 produced the solution for Lyon n=100 POI, BPR-light. [Kayros development revision `dba5688`](https://github.com/0nyr/kayros/commit/dba56886167c854d2ae36b627128d6d419f811f4) · [Kayros 1.7.1](https://github.com/0nyr/kayros/commit/2c9f4aedab10bf64365035c300f896ae9e597244)

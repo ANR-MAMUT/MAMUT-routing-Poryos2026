@@ -1,0 +1,40 @@
+{
+  "issue": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/3",
+  "contributor": "InfinitySpeed",
+  "baseline_commit": "73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce",
+  "checker": "mamut-routing-lib 0.13.0",
+  "backends": [
+    "native",
+    "python"
+  ],
+  "solutions": [
+    {
+      "instance": "poryos-lyon-n500-poi",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/3469c8af64cf4d107350ffa68748ae7a6122e46c/poryos2026-lyon/poryos-lyon-n500-poi.json",
+      "sha256": "cc0940f26b88a745c50ea941aa5a00454d4dee940ebbd772b4c5b03e056804ae",
+      "routes": 35,
+      "previous": {
+        "numerator": "72274137241111071229",
+        "denominator": "281474976710656"
+      },
+      "accepted": {
+        "numerator": "72271674616539829661",
+        "denominator": "281474976710656"
+      }
+    },
+    {
+      "instance": "poryos-san_francisco-n1000-poi",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/3469c8af64cf4d107350ffa68748ae7a6122e46c/poryos2026-san-francisco/poryos-san_francisco-n1000-poi.json",
+      "sha256": "c63561f32d74a3091b11354e2f841366cd242b7103bfeb7cd35f0cf7b2c86203",
+      "routes": 76,
+      "previous": {
+        "numerator": "169118776608774680837",
+        "denominator": "140737488355328"
+      },
+      "accepted": {
+        "numerator": "676307273602535273969",
+        "denominator": "562949953421312"
+      }
+    }
+  ]
+}
