@@ -1,5 +1,13 @@
 # Changelog — Poryos2026 collection
 
+## 2026-12-18. 205 Poryos2026 duration improvements from Luis Barbier (FRONTIER)
+
+In [issue #7](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/7), Luis Barbier (FRONTIER) improved 121 TDVRP and 84 TDVRPTW records across 22 base instances. His first submission included 47 transfers of complete plans (44 by Adrien Pichon and 3 by Luis) and 156 recombinations of published routes. He used HiGHS to select a partition of the customers.
+
+In the [second round](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/7#issuecomment-7847643403), Luis joined route prefixes and suffixes at shared customers and reversed short subsequences. He improved 76 of his 84 TDVRPTW proposals. The [third round](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/7#issuecomment-7849748249) improved 118 TDVRP proposals and added 2 targets in Paris and Tokyo. Each target counts once. The [verification record](contributions/2026-12-18-issue-7.json) preserves the earlier plans and credits for reused routes.
+
+We tested all 18,360 directed transfers among the 18 published plans and scenarios on each of the 60 bases at [53bff004](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/tree/53bff004b2bfa5e2b0b0bb37be31a8be7163c374). Complete plans improved 161 targets by more than 1 µs. Both exact backends of mamut-routing-lib 0.13.0 agreed on the costs of all 399 candidates and their respective reference plans.
+
 ## 2026-12-18. 58 improved CVRP records from the AIR-HGS study
 
 In [pull request #6](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/pull/6), Adrien Pichon (Anzury) improved 58 CVRP records, 20 `euclidean`, 19 `shortest` and 19 `fastest`, on the 20 bases with 500 and 1,000 customers. The solutions are by-products of a solver study, not of a search for records. AIR-HGS is a hybrid genetic search with asynchronous route decomposition. 48 solutions come from the second stage of its evaluation, run on a lab VM from 2026-10-29 to 2026-11-08 with 3 seeds and `2.4 n` seconds per run, under five solver configurations on the road metrics and four on `euclidean`. The other 10 come from an earlier study of 200-second runs on a laptop, on the 1,000-customer bases. 50 solutions were found with the route decomposition on, 7 by the same code without it and 1 by PyVRP 0.12.2. [Verification record](contributions/2026-12-18-air-hgs-study.json) · [Before and after](contributions/2026-12-18-air-hgs-study.csv)
