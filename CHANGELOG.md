@@ -1,5 +1,13 @@
 # Changelog — Poryos2026 collection
 
+## 2026-12-18. 58 improved CVRP records from the AIR-HGS study
+
+In [pull request #6](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/pull/6), Adrien Pichon (Anzury) improved 58 CVRP records, 20 `euclidean`, 19 `shortest` and 19 `fastest`, on the 20 bases with 500 and 1,000 customers. The solutions are by-products of a solver study, not of a search for records. AIR-HGS is a hybrid genetic search with asynchronous route decomposition. 48 solutions come from the second stage of its evaluation, run on a lab VM from 2026-10-29 to 2026-11-08 with 3 seeds and `2.4 n` seconds per run, under five solver configurations on the road metrics and four on `euclidean`. The other 10 come from an earlier study of 200-second runs on a laptop, on the 1,000-customer bases. 50 solutions were found with the route decomposition on, 7 by the same code without it and 1 by PyVRP 0.12.2. [Verification record](contributions/2026-12-18-air-hgs-study.json) · [Before and after](contributions/2026-12-18-air-hgs-study.csv)
+
+The median change is −0.29 % (−0.33 % `euclidean`, −0.55 % `shortest`, −0.20 % `fastest`) and the largest −1.98 % (`poryos-san_francisco-n1000-hyb`, `euclidean`). 12 solutions use fewer routes and none uses more. They replace 51 records of Luis Barbier (FRONTIER) and 7 of Florian Rascoussier (0nyr). Each record names the configuration, seed and time limit of its run.
+
+All 1,390 solution files of the study on these 60 instances were priced under edition `r1`, and all are feasible. The native and Python backends of mamut-routing-lib 0.13.0 independently confirmed feasibility and strict improvement for every entry, and a plain-Python recomputation from the raw sidecars gives the same exact costs. Two records stay. On `poryos-san_francisco-n500-hyb` `fastest` the study is 0.08 % behind. On `poryos-paris-n500-poi` `shortest` its best solution has the record's cost at three decimals and an exact sum lower by about 10⁻¹² m, which was not submitted.
+
 ## 2026-12-18. 505 improved records from Luis Barbier (FRONTIER)
 
 In [issue #4](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/4), Luis Barbier improved 55 CVRP records using cyclic segment exchanges and dynamic programming within short route windows. Florian Rascoussier (0nyr) supplied 52 starting solutions, InfinitySpeed supplied 2 and vizzito supplied 1. [Verification record](contributions/2026-12-18-issue-4.json).
