@@ -1,5 +1,13 @@
 # Changelog — Poryos2026 collection
 
+## 2026-12-18. 505 improved records from Luis Barbier (FRONTIER)
+
+In [issue #4](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/4), Luis Barbier improved 55 CVRP records using cyclic segment exchanges and dynamic programming within short route windows. Florian Rascoussier (0nyr) supplied 52 starting solutions, InfinitySpeed supplied 2 and vizzito supplied 1. [Verification record](contributions/2026-12-18-issue-4.json).
+
+In [issue #5](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/5), Luis submitted 2 CVRP, 50 VRPTW, 234 TDVRP and 164 TDVRPTW improvements. His methods included reduced-cost enumeration, route exchanges, PyVRP, set partitioning and time-dependent arrival profiles. Of these 450 entries, 400 contain at least one route absent from the 18 published plans for the same base instance and 11 recombine existing routes. Luis identified and checked 39 transfers of complete plans by Florian Rascoussier (0nyr), who retains route authorship. [Verification record](contributions/2026-12-18-issue-5.json).
+
+The native and Python backends of mamut-routing-lib 0.13.0 independently confirmed feasibility and strict improvement for every entry under edition r1.
+
 ## 2026-12-07. Euclidean CVRP improvements for Lyon and San Francisco
 
 InfinitySpeed improved the Lyon n500 POI record by 8.749 m with 35 routes and the San Francisco n1000 POI record by 298.131 m with 76 routes. The native and Python exact checkers agreed on both improvements. [Verification record](contributions/2026-12-07-issue-3.json).

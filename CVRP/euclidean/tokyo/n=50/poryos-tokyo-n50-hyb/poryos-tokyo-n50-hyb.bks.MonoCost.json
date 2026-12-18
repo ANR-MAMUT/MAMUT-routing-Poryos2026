@@ -1,34 +1,38 @@
 {
     "instance_name": "poryos-tokyo-n50-hyb",
     "routes": [
-        [8, 5, 31, 26, 48, 23, 1, 16],
-        [14],
+        [1, 23, 48, 26, 31, 33, 38],
+        [8, 5, 14, 16],
+        [12, 7, 41, 43, 39, 32, 6, 30, 25, 49, 44, 45, 42, 36, 29, 10, 2, 50, 34, 46],
         [18, 9, 40, 37, 22, 17, 3, 35, 11, 4, 47, 27, 15, 20, 21, 13, 28],
-        [19, 24, 25, 49, 44, 45, 42, 36, 29, 10, 2, 50, 34, 46],
-        [38, 33, 43, 39, 30, 32, 6, 41, 7, 12]
+        [19, 24]
     ],
-    "cost": 146766.588,
+    "cost": 146396.325,
     "metadata": {
-        "authors": "Florian Rascoussier (0nyr)",
-        "source": "PyVRP HGS on 1000-scaled integers (seed=123, time_limit=480s)",
-        "validated_by": "mamut-routing-lib MonoCost checker (float domain)",
-        "date": "2026-07-10T04:08:42",
-        "validated_cost": 146766.588,
+        "source": "Reduced-cost route enumeration and exact partitioning on small cases. Cyclic segment exchanges, local reordering, PyVRP 0.14.1 iterated local search and route selection on larger time-window cases. Previous record by Florian Rascoussier (0nyr).",
+        "date": "2026-12-17",
+        "submitted_by": "Luis Barbier (FRONTIER)",
+        "contribution": "new routes",
+        "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/5",
+        "previous_authors": "Florian Rascoussier (0nyr)",
+        "submission_sha256": "c3125b348422b5abc0a3393485aea856e7c8d15a66bc3f3173a7452b4a4e1f3b",
+        "authors": "Luis Barbier (FRONTIER)",
+        "validated_cost": 146396.325,
         "validated_num_routes": 5,
         "standard": {
             "profile": "binary64-exact-v1",
             "objective": "MonoCost",
             "num_routes": 5,
-            "routes_sha256": "6bc6d408d063f2d30b85569ab4549d9b18d4f3aa25d6f06f41606cf44f6b348f",
+            "routes_sha256": "7fc0dadbf47e93920f9eb37c3b223b2e6a686c6ae5501ff27012941fc3876c29",
             "authoritative_cost": {
-                "numerator": "2581945121200152785",
+                "numerator": "2575431385618789177",
                 "denominator": "17592186044416"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
                 "backend": "cpp-dyadic-prepared",
-                "implementation_sha256": "93280715da2a0e48789e5e4b3caef287f5214a05e5344e6416c52bc32d38c1d3",
+                "implementation_sha256": "a53cf186bedce76f7f00bdd837357d022df15dfd300ef56befa64f28697b1029",
                 "runtime": "CPython 3.12.12",
                 "verification_status": "incumbent-verified"
             },

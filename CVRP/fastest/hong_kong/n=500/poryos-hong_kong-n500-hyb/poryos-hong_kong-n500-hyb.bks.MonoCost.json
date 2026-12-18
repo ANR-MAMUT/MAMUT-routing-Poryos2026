@@ -3,6 +3,7 @@
     "routes": [
         [4, 225, 73, 22, 490, 175, 37, 167, 41, 244, 253, 136],
         [15, 87, 274, 337, 214, 236, 98, 231],
+        [16, 57, 58, 180, 327, 452, 395, 350, 295, 6, 168, 140],
         [40, 494, 375, 127, 158, 82],
         [44, 212, 293, 315, 441, 192, 261, 115, 364, 280, 406, 417, 443, 435, 345, 456, 451, 379, 463, 133],
         [68, 90, 157, 107, 17, 2, 123, 195, 396, 200, 94, 56, 238, 146, 20],
@@ -10,7 +11,6 @@
         [99, 239, 129, 197, 467, 298, 391, 120, 247, 35, 110, 163, 222, 124, 13],
         [103, 161, 95, 209, 221],
         [137, 50, 150, 39, 181, 119, 324, 265, 444, 283, 108, 81, 12, 31, 47, 130, 66, 23, 9, 341, 173, 26, 179],
-        [168, 140, 6, 295, 350, 452, 395, 327, 180, 58, 57, 16],
         [170, 117, 72, 368, 88],
         [172, 189, 128, 38, 75, 79, 84, 411, 25, 162],
         [183, 211, 54, 118, 5, 201, 439, 403, 207, 322, 159, 202, 53, 156, 144, 11, 134, 8, 122],
@@ -44,28 +44,32 @@
         [482, 477, 62, 230, 182, 437, 387, 413, 334, 24],
         [484, 152, 321, 404, 373, 385, 414, 419, 269, 113, 74, 34, 263, 354, 264, 394]
     ],
-    "cost": 69063.098,
+    "cost": 69041.045,
     "metadata": {
-        "authors": "Florian Rascoussier (0nyr)",
-        "source": "PyVRP HGS on 1000-scaled integers (seed=123, time_limit=1800s)",
-        "validated_by": "mamut-routing-lib MonoCost checker (float domain)",
-        "date": "2026-07-10T04:08:42",
-        "validated_cost": 69063.098,
+        "source": "Cyclic segment exchanges and exact dynamic programming within short route windows. Previous record by Florian Rascoussier (0nyr).",
+        "date": "2026-12-17",
+        "submitted_by": "Luis Barbier (FRONTIER)",
+        "contribution": "new routes",
+        "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/4",
+        "previous_authors": "Florian Rascoussier (0nyr)",
+        "submission_sha256": "f82ed810c5c29bea56d732f853c0420362889094070d03eb65e3affe23282dbb",
+        "authors": "Luis Barbier (FRONTIER)",
+        "validated_cost": 69041.045,
         "validated_num_routes": 42,
         "standard": {
             "profile": "binary64-exact-v1",
             "objective": "MonoCost",
             "num_routes": 42,
-            "routes_sha256": "35fd08df52edbb1c369c4fd75cb266bab3bdc8674151a2b30aa2e2ed8f9c9ebb",
+            "routes_sha256": "6b111980e88ece4fd0aa9c05b4d2e9e86d91bbebd103156533934cdda20a1a0a",
             "authoritative_cost": {
-                "numerator": "38879067802231505951",
+                "numerator": "38866653066908705787",
                 "denominator": "562949953421312"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
                 "backend": "cpp-dyadic-prepared",
-                "implementation_sha256": "93280715da2a0e48789e5e4b3caef287f5214a05e5344e6416c52bc32d38c1d3",
+                "implementation_sha256": "a53cf186bedce76f7f00bdd837357d022df15dfd300ef56befa64f28697b1029",
                 "runtime": "CPython 3.12.12",
                 "verification_status": "incumbent-verified"
             },
