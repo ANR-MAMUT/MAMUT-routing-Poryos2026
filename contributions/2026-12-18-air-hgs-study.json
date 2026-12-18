@@ -1,4 +1,5 @@
 {
+ "pull_request": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/pull/6",
  "contributor": "Adrien Pichon (Anzury)",
  "baseline_commit": "dc03cf8ae4aaa6139ba4e0c116e32b4cdb495b22",
  "checker": "mamut-routing-lib 0.13.0",
