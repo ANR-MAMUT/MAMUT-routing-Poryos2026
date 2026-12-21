@@ -2,34 +2,30 @@
     "instance_name": "poryos-lyon-n10-poi-bpr-heavy",
     "routes": [
         [1, 2, 9, 5, 7, 10, 3],
-        [6],
-        [8, 4]
+        [6, 4],
+        [8]
     ],
     "cost": 9741.436907815649,
     "metadata": {
+        "source": "Kayros 2.0.0.dev0 cb9cdb3bd9fac24aac57f887d79b4b55bdf42a01 (highs)",
         "authors": "Florian Rascoussier (0nyr)",
-        "source": "kayros 0.4.0 TD-ILS (seed=7, time_limit=120s)",
-        "validated_by": "mamut-routing-lib",
-        "date": "2026-07-16T11:28:44",
         "validated_cost": 9741.436907815649,
         "validated_num_routes": 3,
-        "route_durations": [6127.951982436675, 1140.2410424827972, 2473.243882896177],
-        "route_departure_times": [0.0, 0.0, 0.0],
         "standard": {
             "profile": "td-binary64-exact-v1",
             "objective": "Duration",
             "num_routes": 3,
-            "routes_sha256": "c1e662204d0f318b71732dfd3ccdb673ee68a7d3891732d246de839e8c2756b7",
+            "routes_sha256": "39411a0322c47886527505be87b889817fe00c55327efb5edac76c3cc0945a22",
             "authoritative_cost": {
-                "numerator": "521706670921517698440930088409895019501955449346411660865313367617816112143182795770620554304907471667492041730156628344780063950710412441",
-                "denominator": "53555412395367192761944401766461342428540353020386243282881178595065426772003564176021908756763988046204485440108828486428262400000000"
+                "numerator": "7324295329752927239578096222831505302595768989417793777786043387041511896953232789478464306681603264392456038786937706881626733541961488627",
+                "denominator": "751870119271272376596459673961549461021910095755478376368046937482678309933212049018676294445519005363753474363092100482649292800000000"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
                 "backend": "cpp-gmp-compose",
-                "implementation_sha256": "e74c3cf2062d560ef164ff38b83135a20103a15bec639f3abd1d897508ed87c2",
-                "runtime": "CPython 3.12.12",
+                "implementation_sha256": "2985cf3ce6dde6a5c91a85adfa5cdd962bd66e2adf6afe8618f0f1b1399793a5",
+                "runtime": "CPython 3.13.12",
                 "verification_status": "incumbent-verified"
             },
             "route_evaluations": [
@@ -45,8 +41,8 @@
                 },
                 {
                     "duration": {
-                        "numerator": "40426793172119402158133872928626493",
-                        "denominator": "35454602725133291073110917775360"
+                        "numerator": "98457873939413888956019101618184072263611997909366097",
+                        "denominator": "40305042765078085510262628522712210089444586291200"
                     },
                     "departure_time": {
                         "numerator": "0",
@@ -55,8 +51,8 @@
                 },
                 {
                     "duration": {
-                        "numerator": "99406528600997638127550508751808348950240108474800639",
-                        "denominator": "40192772450969232904384459641033345994487916134400"
+                        "numerator": "1034740057842130427382073056152845",
+                        "denominator": "883889188049761516277974695936"
                     },
                     "departure_time": {
                         "numerator": "0",
@@ -67,6 +63,18 @@
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "715573a5d8e9a2c3dd46628be1359a56a28554b8174f2f6fe196a88af70b8806"
+        },
+        "date": "2026-12-21T01:14:00",
+        "optimality": {
+            "status": "solver-reported-optimal",
+            "target_profile": "td-binary64-exact-v1",
+            "solver": "Kayros 2.0.0.dev0 cb9cdb3bd9fac24aac57f887d79b4b55bdf42a01 (highs)",
+            "campaign": "s147 Duration time_limit_s=3600 memory_limit_mib=5500 backward_bound=0 mamut=0.13.0",
+            "evidence": {
+                "path": "evidence/87186efda86f630e320b7c577fb505976b83d78792548be10f81e825c7180114/8f98e53fa180fece3a2c93159f8b8e84011d6db0e0e0df615b3aa3e662915eb8.json",
+                "sha256": "2f1f7f47f92e841e673f20225f93d715db62d39561644d2a3b75a12b9dee7162",
+                "scope": "file"
+            }
         }
     },
     "objective_function": "Duration"

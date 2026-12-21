@@ -2,34 +2,30 @@
     "instance_name": "poryos-lyon-n10-poi-bpr-heavy",
     "routes": [
         [1, 2, 9, 5, 7, 10, 3],
-        [6],
-        [8, 4]
+        [6, 4],
+        [8]
     ],
     "cost": 9741.407142726337,
     "metadata": {
+        "source": "Kayros 2.0.0.dev0 cb9cdb3bd9fac24aac57f887d79b4b55bdf42a01 (highs)",
         "authors": "Florian Rascoussier (0nyr)",
-        "source": "kayros 0.4.0 TD-ILS (seed=7, time_limit=120s)",
-        "validated_by": "mamut-routing-lib",
-        "date": "2026-07-16T07:49:40",
         "validated_cost": 9741.407142726337,
         "validated_num_routes": 3,
-        "route_durations": [6127.922217347363, 1140.2410424827972, 2473.243882896177],
-        "route_departure_times": [80471.71864778976, 0.0, 0.0],
         "standard": {
             "profile": "td-binary64-exact-v1",
             "objective": "Duration",
             "num_routes": 3,
-            "routes_sha256": "c1e662204d0f318b71732dfd3ccdb673ee68a7d3891732d246de839e8c2756b7",
+            "routes_sha256": "39411a0322c47886527505be87b889817fe00c55327efb5edac76c3cc0945a22",
             "authoritative_cost": {
-                "numerator": "4735202081399722343296230755400365405958089415093091243600354068788516156651695417422720349643605353708146333481307658918658435017619099569177",
-                "denominator": "486090152276961197612021755273097665332118910970105858047537534533810691015559100312392425884710985267400422120795128529229139728872243200"
+                "numerator": "80723291348554484509992957056334022937232991327368281006074867168849755884106369000697498253689157842928765951669827154531859728014333971687047",
+                "denominator": "8286615081972888796162482604557863272407602552096525283977993221396219685106025668174667528420086991862974235204504663167277764707562291200"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
                 "backend": "cpp-gmp-compose",
-                "implementation_sha256": "e74c3cf2062d560ef164ff38b83135a20103a15bec639f3abd1d897508ed87c2",
-                "runtime": "CPython 3.12.12",
+                "implementation_sha256": "2985cf3ce6dde6a5c91a85adfa5cdd962bd66e2adf6afe8618f0f1b1399793a5",
+                "runtime": "CPython 3.13.12",
                 "verification_status": "incumbent-verified"
             },
             "route_evaluations": [
@@ -45,8 +41,8 @@
                 },
                 {
                     "duration": {
-                        "numerator": "40426793172119402158133872928626493",
-                        "denominator": "35454602725133291073110917775360"
+                        "numerator": "98457873939413888956019101618184072263611997909366097",
+                        "denominator": "40305042765078085510262628522712210089444586291200"
                     },
                     "departure_time": {
                         "numerator": "0",
@@ -55,8 +51,8 @@
                 },
                 {
                     "duration": {
-                        "numerator": "99406528600997638127550508751808348950240108474800639",
-                        "denominator": "40192772450969232904384459641033345994487916134400"
+                        "numerator": "1034740057842130427382073056152845",
+                        "denominator": "883889188049761516277974695936"
                     },
                     "departure_time": {
                         "numerator": "0",
@@ -67,6 +63,18 @@
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "67068577c59c5c111d889558dbebeab37891cef4c3f6ce021bf92bc742dd72f9"
+        },
+        "date": "2026-12-21T01:11:52",
+        "optimality": {
+            "status": "solver-reported-optimal",
+            "target_profile": "td-binary64-exact-v1",
+            "solver": "Kayros 2.0.0.dev0 cb9cdb3bd9fac24aac57f887d79b4b55bdf42a01 (highs)",
+            "campaign": "s147 Duration time_limit_s=3600 memory_limit_mib=5500 backward_bound=2 mamut=0.13.0",
+            "evidence": {
+                "path": "evidence/594af7060d05880e4acefc87fca746b36b68625428b19644d852dd0721a6bad8/e075a423eccbbbdf0b44c6300c99e044ebe8c84a2f7a2577f57eefa13662e8a9.json",
+                "sha256": "6f1293816a5f76381ea5b9f5ae0ebf43fb953d1c49c4ca3485bd7ee1fb8112d9",
+                "scope": "file"
+            }
         }
     },
     "objective_function": "Duration"

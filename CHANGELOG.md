@@ -1,5 +1,11 @@
 # Changelog — Poryos2026 collection
 
+## 2026-12-21. Duration optimality proofs
+
+Kayros 2.0.0.dev0 (revision `cb9cdb3`) supplied optimality proofs for 238 Duration records in edition r1 under `td-binary64-exact-v1`. The standalone verifier checked every selected ledger. The 235 records with equal exact cost retain their routes and attribution. A strict decrease in the authoritative fraction changed 3 records. These differences are below 1e-12 benchmark time units.
+
+Each record links to a family-relative receipt through `metadata.optimality.evidence`. Verify its SHA-256 digest, download the [ledger archive](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/releases/tag/kayros-2.0.0-proofs) from `archive.url` and check `archive.sha256`. Extract `member`, check its digest against `proof_sha256` and run `kayros_ledger_verify` on that file. The receipt gives both witness digests when the stored and replayed routes differ.
+
 ## 2026-12-18. 205 Poryos2026 duration improvements from Luis Barbier (FRONTIER)
 
 In [issue #7](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/7), Luis Barbier (FRONTIER) improved 121 TDVRP and 84 TDVRPTW records across 22 base instances. His first submission included 47 transfers of complete plans (44 by Adrien Pichon and 3 by Luis) and 156 recombinations of published routes. He used HiGHS to select a partition of the customers.
