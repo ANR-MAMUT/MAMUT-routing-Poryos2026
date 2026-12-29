@@ -3,6 +3,7 @@
     "routes": [
         [15, 290, 154, 263, 490, 474, 415, 434, 113, 494, 448, 197, 202],
         [18, 89, 354, 426, 3, 198, 49, 157, 163, 346, 443, 467, 158, 465, 226, 102, 302, 283, 271],
+        [29, 409, 349, 483, 84, 73, 368, 47, 176, 437, 220, 493, 429, 9, 81, 104, 118, 21, 94, 382, 396, 37, 30],
         [32, 148, 411],
         [34, 398, 116, 477, 277, 258, 12, 42, 35, 152, 373, 388, 100, 259, 173, 121, 132, 311],
         [46, 36, 218, 404, 361, 5, 482, 325, 248, 428, 24, 237, 322, 115, 171, 93],
@@ -10,7 +11,7 @@
         [71, 151, 107, 109, 214],
         [72, 209, 431, 285, 48],
         [105, 178, 111, 495, 369, 180, 82, 475, 165, 278, 239, 336, 2, 314, 90],
-        [117, 293, 342, 424, 91, 16, 409, 176, 437, 220, 493, 429, 9, 81, 104, 118, 21, 94, 382, 396, 37, 30],
+        [117, 293, 342, 424, 91, 427, 294, 16, 119],
         [131, 99, 128, 303, 110, 88, 76, 159, 129, 305, 227, 140, 401, 338, 252, 419, 92],
         [145, 296, 295, 287, 213, 61, 468, 344, 57, 7, 40, 68, 194, 138, 327, 318],
         [150, 133, 273],
@@ -32,7 +33,6 @@
         [375, 410, 196, 380, 323],
         [376, 470, 362, 85, 438, 210, 175, 139, 280, 328, 186, 59, 224, 466, 476, 334, 108, 41, 63, 469, 256],
         [393, 455, 177, 135, 244, 182, 472, 403, 236, 211, 310, 245],
-        [427, 294, 29, 349, 483, 84, 73, 368, 47, 119],
         [435, 329, 412, 422, 372, 386, 436],
         [439, 397, 262, 464, 270, 497, 452, 200, 312, 234, 217, 352, 308, 460, 417, 134],
         [453, 498, 335, 402, 363, 240, 456, 413, 457, 473, 407],
@@ -40,39 +40,38 @@
         [471, 288, 299, 172, 66, 190, 267, 251, 269, 330, 222, 232, 356, 43, 489, 274, 247, 243, 384, 360],
         [492, 309, 399, 266, 451, 499, 230, 364, 366, 19, 496, 126, 235, 25, 120, 261, 153, 225]
     ],
-    "cost": 51854.348,
+    "cost": 51851.46,
     "metadata": {
-        "source": "Reduced-cost route enumeration and exact partitioning on small cases. Cyclic segment exchanges, local reordering, PyVRP 0.14.1 iterated local search and route selection on larger time-window cases. Previous record by Florian Rascoussier (0nyr).",
-        "date": "2026-12-17",
-        "submitted_by": "Luis Barbier (FRONTIER)",
+        "method": "Two-route dynamic programming with directed arcs, capacity constraints and label dominance.",
+        "previous_authors": "Luis Barbier (FRONTIER)",
+        "source": "Refinement of Poryos2026 at ad890ad03487cf54d7c521e6ccc9e9a4ca395d2c. Kept 36 incumbent routes and produced 2 changed routes.",
         "contribution": "new routes",
-        "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/5",
-        "previous_authors": "Florian Rascoussier (0nyr)",
-        "submission_sha256": "8ac1ab84a24565fff571e0e9020798cf582df598886005e2be2edb116798c900",
-        "authors": "Luis Barbier (FRONTIER)",
-        "validated_cost": 51854.348,
+        "submitted_by": "Yihao WANG",
+        "authors": "Yihao WANG",
+        "validated_cost": 51851.46,
         "validated_num_routes": 38,
         "standard": {
             "profile": "binary64-exact-v1",
             "objective": "MonoCost",
             "num_routes": 38,
-            "routes_sha256": "79a2b43e4eb4512ac7f73094c03e046a95a21b03ea8d06cf8690aaacf351f1ab",
+            "routes_sha256": "db2296b65d5860d153cceb9f3a339bc0e10877722e0af6d371b0a23209acf642",
             "authoritative_cost": {
-                "numerator": "467062444660680047711",
+                "numerator": "467036431869232355507",
                 "denominator": "9007199254740992"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
-                "backend": "cpp-dyadic-prepared",
-                "implementation_sha256": "a53cf186bedce76f7f00bdd837357d022df15dfd300ef56befa64f28697b1029",
-                "runtime": "CPython 3.12.12",
+                "backend": "python-fraction",
+                "implementation_sha256": "1875a43d8c77098cefe99f5757161b26df028b05f17e883c66fc7244ceb6c5e0",
+                "runtime": "CPython 3.14.6",
                 "verification_status": "incumbent-verified"
             },
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "68eb594a5b30a1c1bda69437581d17357ec05716df8f4d9933122f2b6cfaa83c"
-        }
+        },
+        "date": "2026-12-29T20:01:55"
     },
     "objective_function": "MonoCost"
 }

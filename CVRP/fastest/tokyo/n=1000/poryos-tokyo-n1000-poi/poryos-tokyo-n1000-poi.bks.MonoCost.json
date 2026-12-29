@@ -20,7 +20,7 @@
         [219, 288, 410, 429, 120, 366, 9, 248, 316, 996, 688, 799, 469, 551, 541, 653, 880, 465],
         [229, 367, 519, 978, 613, 485, 916, 199],
         [236, 509, 727, 505, 29, 358, 134, 486, 255, 484, 931, 810, 954, 163, 725, 526],
-        [251, 567, 862, 261, 896, 206, 342, 565, 232, 1000, 827, 535],
+        [251, 498, 975, 786, 133, 785, 348, 712, 644, 759, 707],
         [259, 64, 372, 322, 415, 676, 158, 744],
         [262, 119, 393, 141, 460, 337, 153, 405, 384, 477, 302, 960, 618, 370, 729, 778],
         [264, 263, 311, 419, 772, 10, 816, 224, 266, 60, 425, 835, 42, 790],
@@ -34,15 +34,15 @@
         [418, 244, 194, 107, 616, 241, 731, 482],
         [420, 626, 545, 341, 777, 260, 411, 416, 103, 566, 186, 378, 529, 792, 479, 584, 798, 90, 135, 844, 640],
         [423, 72, 608, 491, 247, 753, 31, 987, 645, 579],
+        [441, 992, 445, 4, 471, 3, 438],
         [453, 609, 160, 436, 604, 804, 934, 123, 943, 646],
         [468, 467, 442, 766, 735, 1, 642, 332, 919, 620],
-        [498, 975, 786, 133, 785, 348, 712, 644, 759, 707, 438],
         [499, 403, 520, 991, 751, 292, 377, 756, 684, 225, 501, 623, 329, 899, 937, 23, 606, 502, 430],
         [512, 318, 865, 596, 846, 933],
         [515, 169, 496, 601, 110, 16, 364, 656, 71, 310, 19, 472, 47, 92, 572],
-        [525, 967, 984, 788, 544, 860, 15, 167, 231, 56, 973, 285, 576, 962, 434, 238, 629, 940, 86, 181, 74, 475, 256, 340],
+        [525, 967, 984, 567, 862, 261, 896, 206, 342, 565, 232, 1000, 827, 535],
         [532, 286, 147, 435, 449, 614, 383, 548, 782, 151, 24, 444, 65, 808, 677, 95, 693, 796, 83, 929, 149],
-        [538, 441, 992, 445, 4, 471, 3],
+        [538, 171, 527, 909, 651, 487, 957, 714, 685, 284, 969, 826],
         [554, 282, 630, 352, 157],
         [557, 591, 84, 546, 122, 404, 328, 62],
         [560, 394, 531, 533],
@@ -79,61 +79,40 @@
         [935, 320, 682, 392, 353, 845, 528, 578, 166, 336, 841, 235, 874, 902, 424, 172, 705, 622],
         [956, 45, 610, 998, 296, 426, 710, 139, 281, 293, 21, 451, 245, 46, 201, 351, 309],
         [976, 517, 522, 595, 761, 815, 709, 504, 941, 814, 216, 221, 131, 681, 734, 315, 737, 331, 521, 234, 36, 362, 334],
-        [982, 820, 171, 527, 909, 651, 487, 957, 714, 685, 284, 969, 826]
+        [982, 820, 788, 544, 860, 15, 167, 231, 56, 973, 285, 576, 962, 434, 238, 629, 940, 86, 181, 74, 475, 256, 340]
     ],
-    "cost": 84716.384,
+    "cost": 84710.256,
     "metadata": {
-        "method": "air-hgs",
-        "arm": "kmed_move",
-        "configuration": "route decomposition on, routes grouped by k-medoids on the cost matrix, insertion-cost dissimilarity between routes (development version of 2026-08-26)",
-        "seed": 1,
-        "time_limit_s": 199.8,
-        "wall_time": 199.913,
-        "solver_version": {
-            "binary_sha256": "35524f7f145c3efa3e94f981938652404dad335431ec0af5798fb5b1fd78331d",
-            "campaign_tree_git": "80d85b0bbfef874f23684788bf121455a85c2905"
-        },
-        "campaign": "air-hgs-grouping-study",
-        "phase": "noneuclid_panelB",
-        "host": "13th Gen Intel(R) Core(TM) i7-1365U",
-        "run_date": "2026-08-26T13:27:55",
-        "solver_report": {
-            "objective": "total-arc-cost",
-            "encoding": "decimal-text",
-            "value": "84716.4",
-            "family_units_per_solver_unit": {
-                "numerator": "1",
-                "denominator": "1"
-            }
-        },
-        "submission_sha256": "da59f984f054cbe9c56611111c1df5ab374338846dc6802831144d6865109afb",
-        "previous_authors": "Luis Barbier (FRONTIER)",
-        "authors": "Adrien Pichon (Anzury)",
-        "validated_cost": 84716.384,
+        "method": "Capacity-constrained cyclic exchanges of route segments with directed route reordering.",
+        "previous_authors": "Adrien Pichon (Anzury)",
+        "source": "Refinement of Poryos2026 at ad890ad03487cf54d7c521e6ccc9e9a4ca395d2c. Kept 74 incumbent routes and produced 5 changed routes.",
+        "contribution": "new routes",
+        "submitted_by": "Yihao WANG",
+        "authors": "Yihao WANG",
+        "validated_cost": 84710.256,
         "validated_num_routes": 79,
         "standard": {
             "profile": "binary64-exact-v1",
             "objective": "MonoCost",
             "num_routes": 79,
-            "routes_sha256": "9d11781a977e8516a64baf80577d1b4cb9bc8df6451769ef26daf1c1454f0d3a",
+            "routes_sha256": "833c8b0b368faaba214a814a5310c7a0b5562a992a68c8d021afae1a8f9f244f",
             "authoritative_cost": {
-                "numerator": "1526114701658303394035",
+                "numerator": "1526004309424237289331",
                 "denominator": "18014398509481984"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
-                "backend": "cpp-dyadic-prepared",
-                "implementation_sha256": "a53cf186bedce76f7f00bdd837357d022df15dfd300ef56befa64f28697b1029",
-                "runtime": "CPython 3.12.12",
+                "backend": "python-fraction",
+                "implementation_sha256": "1875a43d8c77098cefe99f5757161b26df028b05f17e883c66fc7244ceb6c5e0",
+                "runtime": "CPython 3.14.6",
                 "verification_status": "incumbent-verified"
             },
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "b64a49ed82464236dd73901023e31e5f3f7f056371f617d45fb16f5d6895046c"
         },
-        "date": "2026-12-18T09:06:10",
-        "solver_cost": 84716.4
+        "date": "2026-12-29T19:55:43"
     },
     "objective_function": "MonoCost"
 }

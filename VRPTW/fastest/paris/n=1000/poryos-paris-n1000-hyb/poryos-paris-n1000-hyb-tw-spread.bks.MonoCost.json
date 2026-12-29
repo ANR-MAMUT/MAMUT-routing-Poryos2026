@@ -52,13 +52,13 @@
         [640, 101, 924, 506, 655, 361, 601, 144, 45, 422],
         [667, 46, 665, 306, 765, 268, 401, 95, 869, 510, 532, 442, 898, 114, 385, 281, 32, 982],
         [669, 838, 811, 703, 796, 546],
-        [681, 798, 940, 890, 958, 57, 692, 410, 902, 746, 531, 731, 18, 909, 413, 145],
+        [681, 680, 890, 958, 57, 692, 410, 902, 746, 531, 731, 18, 909, 413, 145],
         [706, 251, 978, 967, 619, 625, 744, 776, 181, 494, 242],
         [713, 206, 3, 448, 266, 479, 256, 277, 108, 500, 358, 236, 293],
         [722, 216, 93, 328, 2, 332, 109, 333, 87, 8, 355, 79, 777, 447, 260, 466, 168],
         [759, 647, 356, 524, 9, 611, 829],
         [770, 684, 711, 815, 528, 562, 534, 951, 656, 928, 714, 934, 299, 847, 390],
-        [772, 930, 975, 680, 135, 947, 232, 935, 572, 760, 261, 388, 732, 294, 300],
+        [772, 930, 975, 940, 798, 135, 947, 232, 935, 572, 760, 261, 388, 732, 294, 300],
         [778, 5, 700, 814, 571, 420, 962, 282, 312, 419],
         [793, 331, 253, 961, 604, 247, 971, 280, 78, 743, 501, 222, 172, 795],
         [808, 554, 129, 549, 252, 301, 485, 91, 452, 127, 378, 484, 403, 176, 131, 38, 163, 15, 50],
@@ -77,39 +77,38 @@
         [914, 658, 921, 637, 585, 852, 89, 794, 297],
         [931, 897, 498, 271, 804, 424, 987, 586, 646, 249, 54, 320]
     ],
-    "cost": 94172.188,
+    "cost": 94163.875,
     "metadata": {
-        "source": "Reduced-cost route enumeration and exact partitioning on small cases. Cyclic segment exchanges, local reordering, PyVRP 0.14.1 iterated local search and route selection on larger time-window cases. Previous record by Florian Rascoussier (0nyr).",
-        "date": "2026-12-17",
-        "submitted_by": "Luis Barbier (FRONTIER)",
+        "method": "Capacity-constrained cyclic exchanges of route segments with directed route reordering.",
+        "previous_authors": "Luis Barbier (FRONTIER)",
+        "source": "Refinement of Poryos2026 at ad890ad03487cf54d7c521e6ccc9e9a4ca395d2c. Kept 73 incumbent routes and produced 2 changed routes.",
         "contribution": "new routes",
-        "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/5",
-        "previous_authors": "Florian Rascoussier (0nyr)",
-        "submission_sha256": "bdbef7685e7c282aff2acad9d8c1d3ce0e6e34c1aee590c3fe63733cd7272aa6",
-        "authors": "Luis Barbier (FRONTIER)",
-        "validated_cost": 94172.188,
+        "submitted_by": "Yihao WANG",
+        "authors": "Yihao WANG",
+        "validated_cost": 94163.875,
         "validated_num_routes": 75,
         "standard": {
             "profile": "binary64-exact-v1",
             "objective": "MonoCost",
             "num_routes": 75,
-            "routes_sha256": "5f9027047cda9474c78efe9d5093f34d8d665ecf2e449100e843837826426390",
+            "routes_sha256": "c9acd98f14eeddb9796e69b4271d3cda0d06d478807871e2a3fb08bf198a3222",
             "authoritative_cost": {
-                "numerator": "848227661570928590213",
+                "numerator": "848152784723523927941",
                 "denominator": "9007199254740992"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
-                "backend": "cpp-dyadic-prepared",
-                "implementation_sha256": "a53cf186bedce76f7f00bdd837357d022df15dfd300ef56befa64f28697b1029",
-                "runtime": "CPython 3.12.12",
+                "backend": "python-fraction",
+                "implementation_sha256": "1875a43d8c77098cefe99f5757161b26df028b05f17e883c66fc7244ceb6c5e0",
+                "runtime": "CPython 3.14.6",
                 "verification_status": "incumbent-verified"
             },
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "92e0be28a7de5cc5ad6911e47cf0f40349d5274482255c85ceafa203965f4725"
-        }
+        },
+        "date": "2026-12-29T19:55:49"
     },
     "objective_function": "MonoCost"
 }
