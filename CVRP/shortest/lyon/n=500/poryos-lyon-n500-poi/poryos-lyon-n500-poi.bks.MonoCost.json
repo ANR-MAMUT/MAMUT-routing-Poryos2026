@@ -9,8 +9,9 @@
         [65, 493, 122, 193, 347, 28, 144, 37, 284, 149, 259, 131],
         [74, 205, 174, 402],
         [75, 264, 183, 472, 158, 291],
-        [77, 155, 95, 102, 11, 252, 379, 354, 196, 82, 141, 54, 395, 80, 31, 137, 228, 50, 30],
+        [77, 155, 95, 11, 252, 379, 354, 196, 82, 141, 54, 395, 80, 31, 137, 228, 50, 30],
         [93, 167, 71, 378, 285, 423, 495, 41, 73, 133, 424, 308, 416, 499, 311, 12, 52, 8],
+        [102, 318, 105, 464, 48, 242, 368, 32, 98, 165, 393, 471, 400, 458, 405, 351, 412],
         [113, 9, 156, 403, 117, 210, 87, 217, 34, 177, 70, 441, 229, 29],
         [125, 319, 19, 124, 455, 139, 408, 480, 282, 362, 330, 88, 459, 116, 293, 123, 99, 256],
         [135, 92, 313, 222, 322, 140, 56, 371, 275, 49, 396],
@@ -25,7 +26,6 @@
         [276, 128, 64, 176, 90, 198, 278, 203, 162, 370, 294, 84, 214, 250],
         [281, 288, 186, 142, 18, 211, 66, 190, 428, 386, 146, 292, 38, 325],
         [295, 215, 178, 433, 216, 14, 364, 138, 212, 491, 247, 475, 484, 91, 20],
-        [318, 105, 464, 48, 242, 368, 32, 98, 165, 393, 471, 400, 458, 405, 351, 412],
         [341, 304, 440, 327, 478, 355, 312, 180, 257, 63, 374, 357, 234, 101],
         [348, 126, 366, 431, 406, 360, 421, 258, 320, 356, 17, 251, 199, 204, 410, 488, 270, 494, 62, 231, 223, 164, 466, 335],
         [352, 159, 106, 263, 33, 151, 389, 7, 302, 456, 425, 226],
@@ -37,57 +37,38 @@
         [426, 363, 108, 100, 390, 461, 439, 25, 342, 392, 432, 469, 328, 384, 248],
         [485, 4, 305, 181, 39, 260, 43, 191, 273, 192, 173, 185, 492, 237, 453, 200, 53, 103, 397, 309]
     ],
-    "cost": 385058.77,
+    "cost": 385058.76900000003,
     "metadata": {
-        "method": "pyvrp-hgs",
-        "arm": "pyvrp_hgs",
-        "configuration": "PyVRP 0.12.2, default parameters, costs scaled by 1000",
-        "seed": 1,
-        "time_limit_s": 1200.0,
-        "wall_time": 1296.418,
-        "cpu_time_s": 1201.0,
-        "solver_version": "0.12.2",
-        "campaign": "air-hgs-campaign-e",
-        "phase": "stage-2/P-road",
-        "host": "Common KVM processor",
-        "run_date": "2026-11-07T19:47:34",
-        "solver_report": {
-            "objective": "total-arc-cost",
-            "encoding": "integer",
-            "value": "385058770",
-            "family_units_per_solver_unit": {
-                "numerator": "1",
-                "denominator": "1000"
-            }
-        },
-        "submission_sha256": "8d01db520b0ea0e400788d711c2606f153838eddd4c3d05964fb13291f72a404",
-        "previous_authors": "Luis Barbier (FRONTIER)",
-        "authors": "Adrien Pichon (Anzury)",
-        "validated_cost": 385058.77,
+        "method": "Capacity-constrained cyclic exchanges of route segments with directed route reordering.",
+        "previous_authors": "Adrien Pichon (Anzury)",
+        "source": "Refinement of Poryos2026 at ad890ad03487cf54d7c521e6ccc9e9a4ca395d2c. Kept 33 incumbent routes and produced 2 changed routes.",
+        "contribution": "new routes",
+        "submitted_by": "Yihao WANG",
+        "authors": "Yihao WANG",
+        "validated_cost": 385058.76900000003,
         "validated_num_routes": 35,
         "standard": {
             "profile": "binary64-exact-v1",
             "objective": "MonoCost",
             "num_routes": 35,
-            "routes_sha256": "9e34b613eeb64dc768b645bfce091b53a8bb6dc0610ee92cd223cde9bdf36305",
+            "routes_sha256": "1739e511767464adf91a7096889f0237f4dbde1616636bae3150aa3e7b627421",
             "authoritative_cost": {
-                "numerator": "216768816635967691283",
+                "numerator": "216768816073017737931",
                 "denominator": "562949953421312"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
-                "backend": "cpp-dyadic-prepared",
-                "implementation_sha256": "a53cf186bedce76f7f00bdd837357d022df15dfd300ef56befa64f28697b1029",
-                "runtime": "CPython 3.12.12",
+                "backend": "python-fraction",
+                "implementation_sha256": "1875a43d8c77098cefe99f5757161b26df028b05f17e883c66fc7244ceb6c5e0",
+                "runtime": "CPython 3.14.6",
                 "verification_status": "incumbent-verified"
             },
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "a4fa258d54aadded383504b28f090220afe4cd975b6964dddf7fcd5089519d96"
         },
-        "date": "2026-12-18T09:06:24",
-        "solver_cost": 385058.77
+        "date": "2026-12-29T19:59:19"
     },
     "objective_function": "MonoCost"
 }

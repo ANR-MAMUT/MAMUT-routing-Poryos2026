@@ -1,5 +1,9 @@
 # Changelog — Poryos2026 collection
 
+## 2026-12-29. 25 static MonoCost improvements by Yihao WANG (5 CVRP and 20 VRPTW)
+
+Refined existing assignments from `ad890ad03487` using capacity-constrained route exchanges and local search. The original credits are preserved in each record. All candidates passed the Python reference backend of mamut-routing-lib 0.13.0 and a separate exact rational replay.
+
 ## 2026-12-21. Duration optimality proofs
 
 Kayros 2.0.0.dev0 (revision `cb9cdb3`) supplied optimality proofs for 238 Duration records in edition r1 under `td-binary64-exact-v1`. The standalone verifier checked every selected ledger. The 235 records with equal exact cost retain their routes and attribution. A strict decrease in the authoritative fraction changed 3 records. These differences are below 1e-12 benchmark time units.

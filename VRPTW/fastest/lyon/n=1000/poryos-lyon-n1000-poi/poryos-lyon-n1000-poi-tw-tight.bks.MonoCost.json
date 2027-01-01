@@ -2,7 +2,7 @@
     "instance_name": "poryos-lyon-n1000-poi-tw-tight",
     "routes": [
         [20, 159, 196, 54, 613, 220, 611, 155, 251, 716, 434, 86, 567, 787],
-        [22, 522, 717, 403, 254, 487, 418, 134, 340, 583],
+        [22, 522, 717, 403, 254, 134, 340, 583],
         [23, 52, 773, 520, 5, 66, 995, 563, 880, 845, 824, 163, 789, 190, 893, 966, 266, 537],
         [32, 849, 775, 857, 906, 786, 582, 927, 680, 93, 447],
         [41, 373, 499, 388, 121, 199, 827, 269],
@@ -14,7 +14,6 @@
         [128, 217, 172, 600, 337, 445, 367],
         [141, 816, 88, 28, 691, 776, 740, 923, 690, 636, 727, 797, 651],
         [166, 302, 275, 57, 175, 504, 171, 936, 349, 455, 145, 181, 924, 883, 291, 124, 151, 415, 90, 433, 243, 762],
-        [173, 516, 382, 833, 280, 725, 701, 743, 564],
         [189, 497, 129, 663, 26, 47, 55],
         [244, 354, 383, 330, 436, 18, 49, 538, 412, 206, 346, 209, 260, 498, 548],
         [250, 467, 978, 149, 998, 377],
@@ -52,8 +51,9 @@
         [619, 176, 480, 68],
         [679, 126, 386, 790, 708, 96, 308, 830, 664, 278, 441, 720, 911, 230, 571, 898, 834, 714],
         [689, 899, 817, 626, 226, 253, 670, 832, 157, 479, 113],
+        [693, 418, 487, 173, 516, 382, 833, 280, 725, 701, 743, 564],
         [702, 766, 677, 732, 274, 395, 339, 234, 450, 977, 417, 411, 67, 515, 376],
-        [731, 742, 693, 937, 738, 574, 137, 482, 763, 877, 915, 999, 813, 630, 71, 557],
+        [731, 742, 937, 738, 574, 137, 482, 763, 877, 915, 999, 813, 630, 71, 557],
         [734, 355, 36, 449, 338, 82, 246, 587, 50, 238, 397, 869, 136, 865, 654, 828, 69, 463],
         [737, 657, 981, 746, 783, 799, 785, 856, 650, 801, 984, 879, 919, 154, 881, 490, 531, 117, 375, 13, 435],
         [749, 729, 202, 645, 886, 810, 997, 658, 534, 62, 517, 780],
@@ -76,39 +76,38 @@
         [990, 662, 706, 133, 656, 625, 778, 994, 853, 322, 406, 27, 288],
         [991, 326, 683, 882, 808, 34, 700]
     ],
-    "cost": 70061.135,
+    "cost": 70059.721,
     "metadata": {
-        "source": "Reduced-cost route enumeration and exact partitioning on small cases. Cyclic segment exchanges, local reordering, PyVRP 0.14.1 iterated local search and route selection on larger time-window cases. Previous record by Florian Rascoussier (0nyr).",
-        "date": "2026-12-17",
-        "submitted_by": "Luis Barbier (FRONTIER)",
+        "method": "Capacity-constrained cyclic exchanges of route segments with directed route reordering.",
+        "previous_authors": "Luis Barbier (FRONTIER)",
+        "source": "Refinement of Poryos2026 at ad890ad03487cf54d7c521e6ccc9e9a4ca395d2c. Kept 71 incumbent routes and produced 3 changed routes.",
         "contribution": "new routes",
-        "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/5",
-        "previous_authors": "Florian Rascoussier (0nyr)",
-        "submission_sha256": "f3e7298c4da0ef1dc8a31fd27c5b2b3db70af4fd227801233db5c2b0311a8d8e",
-        "authors": "Luis Barbier (FRONTIER)",
-        "validated_cost": 70061.135,
+        "submitted_by": "Yihao WANG",
+        "authors": "Yihao WANG",
+        "validated_cost": 70059.721,
         "validated_num_routes": 74,
         "standard": {
             "profile": "binary64-exact-v1",
             "objective": "MonoCost",
             "num_routes": 74,
-            "routes_sha256": "4dcbdc9792917c3a3f5a86831532b78a94aa8b898aae8082ea51bcf65f4d9cd1",
+            "routes_sha256": "819c337ec4d9579963cfac54ce1e3e05ae75529afc62ebfb762fd6dd514cd022",
             "authoritative_cost": {
-                "numerator": "1262109205916616059591",
+                "numerator": "1262083733557123652059",
                 "denominator": "18014398509481984"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
-                "backend": "cpp-dyadic-prepared",
-                "implementation_sha256": "a53cf186bedce76f7f00bdd837357d022df15dfd300ef56befa64f28697b1029",
-                "runtime": "CPython 3.12.12",
+                "backend": "python-fraction",
+                "implementation_sha256": "1875a43d8c77098cefe99f5757161b26df028b05f17e883c66fc7244ceb6c5e0",
+                "runtime": "CPython 3.14.6",
                 "verification_status": "incumbent-verified"
             },
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "370ea2a33a9d39c8006941d86f481cc1f0ce4b972071b08d5c5207cce0511093"
-        }
+        },
+        "date": "2026-12-29T19:55:46"
     },
     "objective_function": "MonoCost"
 }

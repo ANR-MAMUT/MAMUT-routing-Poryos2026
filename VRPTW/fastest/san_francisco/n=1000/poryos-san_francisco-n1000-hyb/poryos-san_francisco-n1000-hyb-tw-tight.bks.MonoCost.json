@@ -13,13 +13,13 @@
         [155, 565, 197, 989, 185, 405, 457, 194, 128, 628, 642, 81, 273, 351, 37, 646, 24, 763],
         [157, 146, 58, 524, 138, 774, 737, 584, 274, 952, 566, 750, 224, 533, 536, 54, 908],
         [167, 124, 110, 897, 836, 117, 165, 749, 349],
-        [173, 794, 248, 216, 243, 175, 862, 226, 379, 482, 260, 369, 311],
+        [173, 794, 8, 469, 482, 260, 369, 311],
         [180, 388, 50, 390, 330, 12, 861, 21, 174, 622, 281, 855],
         [184, 191, 295, 147, 231, 348, 286, 935, 693, 109],
         [283, 893, 76, 350, 492, 177, 257, 9, 106, 419, 491, 22, 153, 407, 394, 455, 16, 382, 506, 241, 368, 645],
         [294, 68, 358, 441, 360, 501, 353, 41, 553, 832, 112, 755, 78],
         [296, 178, 910, 780, 230, 356, 115, 714, 643],
-        [298, 49, 236, 189, 8, 469, 125, 97, 80, 433, 159, 90, 478, 192, 121, 280, 830, 983, 764, 223, 258, 424, 874, 288, 968, 560],
+        [298, 49, 236, 189, 248, 216, 243, 175, 862, 226, 379, 125, 97, 80, 433, 159, 90, 478, 192, 121, 280, 830, 983, 764, 223, 258, 424, 874, 288, 968, 560],
         [302, 651, 218, 856, 74, 59, 877, 341, 442, 375, 483, 27, 367, 787, 65, 195, 420, 285, 981, 779, 751],
         [304, 707, 555, 679, 228, 436, 657, 831, 331],
         [317, 164, 493, 270, 211, 430, 845, 703, 823, 587, 595, 586, 710, 525, 127, 819, 907, 846, 900, 543, 363, 312, 89, 377, 943, 958, 67, 880, 200, 838, 416],
@@ -78,39 +78,38 @@
         [976, 762, 69, 414, 799, 303, 209, 25, 447],
         [996, 915, 708, 631, 551, 572, 282, 475, 537, 528, 279, 684, 104, 732, 759, 516]
     ],
-    "cost": 111726.125,
+    "cost": 111723.933,
     "metadata": {
-        "source": "Reduced-cost route enumeration and exact partitioning on small cases. Cyclic segment exchanges, local reordering, PyVRP 0.14.1 iterated local search and route selection on larger time-window cases. Previous record by Florian Rascoussier (0nyr).",
-        "date": "2026-12-17",
-        "submitted_by": "Luis Barbier (FRONTIER)",
+        "method": "Two-route dynamic programming with directed arcs, capacity constraints and label dominance.",
+        "previous_authors": "Luis Barbier (FRONTIER)",
+        "source": "Refinement of Poryos2026 at ad890ad03487cf54d7c521e6ccc9e9a4ca395d2c. Kept 74 incumbent routes and produced 2 changed routes.",
         "contribution": "new routes",
-        "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/5",
-        "previous_authors": "Florian Rascoussier (0nyr)",
-        "submission_sha256": "123119b78f7dd40c6630bcc36ef1d6a768343c50f64d0c3a3ffbefc083e5804a",
-        "authors": "Luis Barbier (FRONTIER)",
-        "validated_cost": 111726.125,
+        "submitted_by": "Yihao WANG",
+        "authors": "Yihao WANG",
+        "validated_cost": 111723.933,
         "validated_num_routes": 76,
         "standard": {
             "profile": "binary64-exact-v1",
             "objective": "MonoCost",
             "num_routes": 76,
-            "routes_sha256": "d251d07f201fd703b39a8a5323f52293ba0d981be2d44230730cdb0111bb23e7",
+            "routes_sha256": "0c8296a0e649a7f95367bd7799c40d72bdb3d0bf6e010ac9a79a52ea48ff41f5",
             "authoritative_cost": {
-                "numerator": "2012678939670197832485",
+                "numerator": "2012639452108665047845",
                 "denominator": "18014398509481984"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
-                "backend": "cpp-dyadic-prepared",
-                "implementation_sha256": "a53cf186bedce76f7f00bdd837357d022df15dfd300ef56befa64f28697b1029",
-                "runtime": "CPython 3.12.12",
+                "backend": "python-fraction",
+                "implementation_sha256": "1875a43d8c77098cefe99f5757161b26df028b05f17e883c66fc7244ceb6c5e0",
+                "runtime": "CPython 3.14.6",
                 "verification_status": "incumbent-verified"
             },
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "c552652943176d8d528dcb2def7ac5a710323a814da23e386f54b4d36ceb660f"
-        }
+        },
+        "date": "2026-12-29T19:57:32"
     },
     "objective_function": "MonoCost"
 }
