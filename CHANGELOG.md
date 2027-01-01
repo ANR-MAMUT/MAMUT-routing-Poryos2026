@@ -1,5 +1,9 @@
 # Changelog — Poryos2026 collection
 
+## 2027-01-01. ZeeLin Gopt (PR #9)
+
+ZeeLin Gopt improved the TDVRP Duration record for `poryos-lyon-n100-poi-wave-moderate` from 123,247.384161 to 123,244.170818 seconds at 8 routes. [PR #9](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/pull/9) · [Verification record](contributions/2027-01-01-pr-9.json)
+
 ## 2026-12-29. 25 static MonoCost improvements by Yihao WANG (5 CVRP and 20 VRPTW)
 
 Refined existing assignments from `ad890ad03487` using capacity-constrained route exchanges and local search. The original credits are preserved in each record. All candidates passed the Python reference backend of mamut-routing-lib 0.13.0 and a separate exact rational replay.

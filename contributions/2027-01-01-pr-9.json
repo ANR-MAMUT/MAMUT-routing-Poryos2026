@@ -1,0 +1,26 @@
+{
+  "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/pull/9",
+  "submitted_at": "2026-12-29T22:04:52Z",
+  "contributor": "ZeeLin Gopt",
+  "previous_commit": "5cb2ab4b3dd198fe062e00dbab50e5de9225fd9e",
+  "checker": "mamut-routing-lib 0.13.0",
+  "solutions": [
+    {
+      "path": "TDVRP/lyon/n=100/poryos-lyon-n100-poi/wave-moderate/poryos-lyon-n100-poi-wave-moderate.bks.Duration.json",
+      "previous": 123247.38416140454,
+      "accepted": 123244.17081794674,
+      "old_routes": 8,
+      "routes": 8,
+      "unchanged": 3,
+      "previous_authors": "Luis Barbier (FRONTIER)",
+      "previous_sha256": "008a73ec6acb45b2b478daa1bf0d1c33671fe85508d76402e14ccdf03097c216",
+      "accepted_sha256": "4b92d7f14d3b6dc394d2ac9ca2b6a365576f3a5e1b825f9b8a01a0637ba57382",
+      "manifest_sha256": "3948844530f1ff2581e95552ba9a25ad320754b4cc295b072d3620a6fbbc300d"
+    }
+  ],
+  "submission_commit": "e5b3322e31342d7e3aca7cf2873f62a05c59cb11",
+  "backends": [
+    "native",
+    "python"
+  ]
+}
